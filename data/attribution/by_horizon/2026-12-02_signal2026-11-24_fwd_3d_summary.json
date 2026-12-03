@@ -1,0 +1,430 @@
+{
+  "scan_date": "2026-11-24",
+  "signal_asof": "2026-11-24",
+  "prediction_day": "2026-12-02",
+  "label": "fwd_3d",
+  "n": 11742,
+  "pair_date": "2026-11-23",
+  "label_date": "2026-12-02",
+  "entry_field": "entry_price (Price on signal_asof)",
+  "exit_field": "exit_price_3d (Price on prediction_day)",
+  "features": [
+    {
+      "feature": "Performance (Week)",
+      "ic": -0.43943867001598236,
+      "ic_within_up": -0.4886549687218285,
+      "ic_within_down": 0.012228482207468316,
+      "mean_fwd_when_pos": 0.04778025252240487,
+      "mean_fwd_when_neg": 0.12641937889753366,
+      "n_pos": 3390,
+      "n_neg": 8202
+    },
+    {
+      "feature": "Performance (Month)",
+      "ic": -0.43269297897081344,
+      "ic_within_up": -0.5449051278651692,
+      "ic_within_down": 0.1388321544227154,
+      "mean_fwd_when_pos": 0.031419880324261955,
+      "mean_fwd_when_neg": 0.1281252114253626,
+      "n_pos": 2938,
+      "n_neg": 8624
+    },
+    {
+      "feature": "Relative Strength Index (14)",
+      "ic": -0.39455712990928793,
+      "ic_within_up": -0.3859111650275301,
+      "ic_within_down": 0.15505730889447153,
+      "mean_fwd_when_pos": 0.10290187353006151,
+      "mean_fwd_when_neg": NaN,
+      "n_pos": 11650,
+      "n_neg": 0
+    },
+    {
+      "feature": "upside_pct_lvl",
+      "ic": 0.3750176263742276,
+      "ic_within_up": 0.5643226733968686,
+      "ic_within_down": -0.4002205605004155,
+      "mean_fwd_when_pos": 0.111093742253916,
+      "mean_fwd_when_neg": 0.005872179841873659,
+      "n_pos": 4403,
+      "n_neg": 213
+    },
+    {
+      "feature": "d_Forward P/E",
+      "ic": -0.3666012368316996,
+      "ic_within_up": -0.4258585781956658,
+      "ic_within_down": -0.06079410706500297,
+      "mean_fwd_when_pos": 0.016150774760076377,
+      "mean_fwd_when_neg": 0.07007827164389231,
+      "n_pos": 1704,
+      "n_neg": 1166
+    },
+    {
+      "feature": "true_ret",
+      "ic": -0.3301077330766058,
+      "ic_within_up": -0.35450543708057003,
+      "ic_within_down": -0.1716992837267373,
+      "mean_fwd_when_pos": 0.04567971661541292,
+      "mean_fwd_when_neg": 0.14048164234782617,
+      "n_pos": 5134,
+      "n_neg": 6060
+    },
+    {
+      "feature": "d_Performance (YTD)",
+      "ic": -0.32356110908946034,
+      "ic_within_up": -0.32587700974441225,
+      "ic_within_down": -0.14546013414198183,
+      "mean_fwd_when_pos": 0.04863496464183852,
+      "mean_fwd_when_neg": 0.137214253609875,
+      "n_pos": 5199,
+      "n_neg": 6114
+    },
+    {
+      "feature": "d_200-Day Simple Moving Average",
+      "ic": -0.3219932261264867,
+      "ic_within_up": -0.3250658319298805,
+      "ic_within_down": -0.17466785794919465,
+      "mean_fwd_when_pos": 0.04753074800270823,
+      "mean_fwd_when_neg": 0.14030052969010215,
+      "n_pos": 5453,
+      "n_neg": 6139
+    },
+    {
+      "feature": "d_Price",
+      "ic": -0.3211514110349991,
+      "ic_within_up": -0.3010632371743292,
+      "ic_within_down": -0.1419613269508039,
+      "mean_fwd_when_pos": 0.04567971661541292,
+      "mean_fwd_when_neg": 0.14048164234782617,
+      "n_pos": 5134,
+      "n_neg": 6060
+    },
+    {
+      "feature": "d_Performance (Month)",
+      "ic": -0.3107642184690089,
+      "ic_within_up": -0.3026134279549189,
+      "ic_within_down": -0.1776506337945279,
+      "mean_fwd_when_pos": 0.08603200873532096,
+      "mean_fwd_when_neg": 0.11735292439517431,
+      "n_pos": 4711,
+      "n_neg": 6750
+    },
+    {
+      "feature": "d_50-Day Simple Moving Average",
+      "ic": -0.2942110788298094,
+      "ic_within_up": -0.3022804270299134,
+      "ic_within_down": -0.19438224893043735,
+      "mean_fwd_when_pos": 0.06747171672543259,
+      "mean_fwd_when_neg": 0.13332656658104766,
+      "n_pos": 5658,
+      "n_neg": 5951
+    },
+    {
+      "feature": "d_Performance (Quarter)",
+      "ic": -0.28889479624954884,
+      "ic_within_up": -0.29378465106402335,
+      "ic_within_down": -0.15119705708341183,
+      "mean_fwd_when_pos": 0.0654719737742177,
+      "mean_fwd_when_neg": 0.13651534712894792,
+      "n_pos": 5484,
+      "n_neg": 5728
+    },
+    {
+      "feature": "d_Relative Strength Index (14)",
+      "ic": -0.265965842849514,
+      "ic_within_up": -0.2457324260951588,
+      "ic_within_down": -0.1232955907719069,
+      "mean_fwd_when_pos": 0.04898338103763665,
+      "mean_fwd_when_neg": 0.14135583375032726,
+      "n_pos": 5222,
+      "n_neg": 6118
+    },
+    {
+      "feature": "d_20-Day Simple Moving Average",
+      "ic": -0.2550674082692478,
+      "ic_within_up": -0.2614757693289609,
+      "ic_within_down": -0.20907244912690562,
+      "mean_fwd_when_pos": 0.06791251588157185,
+      "mean_fwd_when_neg": 0.13691391205562892,
+      "n_pos": 6005,
+      "n_neg": 5598
+    },
+    {
+      "feature": "d_Market Cap",
+      "ic": -0.24904539953275207,
+      "ic_within_up": -0.2515091929127759,
+      "ic_within_down": 0.13730802542085846,
+      "mean_fwd_when_pos": 0.06315017458289754,
+      "mean_fwd_when_neg": 0.15113135533573074,
+      "n_pos": 3139,
+      "n_neg": 2555
+    },
+    {
+      "feature": "d_Beta",
+      "ic": -0.16906881683606317,
+      "ic_within_up": -0.1565956901805884,
+      "ic_within_down": -0.01612081251367022,
+      "mean_fwd_when_pos": 0.08082303951443767,
+      "mean_fwd_when_neg": 0.11824729137539376,
+      "n_pos": 5232,
+      "n_neg": 3507
+    },
+    {
+      "feature": "d_Performance (Week)",
+      "ic": -0.16803485900896423,
+      "ic_within_up": -0.19674037368071542,
+      "ic_within_down": -0.2130684706153454,
+      "mean_fwd_when_pos": 0.07100678061983169,
+      "mean_fwd_when_neg": 0.1551252467061656,
+      "n_pos": 7353,
+      "n_neg": 4183
+    },
+    {
+      "feature": "d_Volatility (Month)",
+      "ic": 0.16590590422026397,
+      "ic_within_up": 0.24652393979995782,
+      "ic_within_down": -0.2480161457312734,
+      "mean_fwd_when_pos": 0.12830493042514182,
+      "mean_fwd_when_neg": 0.07581819635921691,
+      "n_pos": 7324,
+      "n_neg": 2678
+    },
+    {
+      "feature": "Short Float",
+      "ic": 0.14960062100093377,
+      "ic_within_up": 0.2656610687147905,
+      "ic_within_down": -0.1365206445888813,
+      "mean_fwd_when_pos": 0.10809250438894358,
+      "mean_fwd_when_neg": NaN,
+      "n_pos": 5583,
+      "n_neg": 0
+    },
+    {
+      "feature": "d_Target Price",
+      "ic": -0.071452669851772,
+      "ic_within_up": -0.07366435827817228,
+      "ic_within_down": 0.050919711508437944,
+      "mean_fwd_when_pos": 0.05089861913983289,
+      "mean_fwd_when_neg": 0.07750331963652399,
+      "n_pos": 158,
+      "n_neg": 301
+    },
+    {
+      "feature": "Relative Volume",
+      "ic": 0.07076888879709073,
+      "ic_within_up": 0.07360329179930386,
+      "ic_within_down": -0.05023321404740545,
+      "mean_fwd_when_pos": 0.10180278448265996,
+      "mean_fwd_when_neg": NaN,
+      "n_pos": 11537,
+      "n_neg": 0
+    },
+    {
+      "feature": "d_Institutional Ownership",
+      "ic": -0.06428862565344437,
+      "ic_within_up": -0.03544752635059836,
+      "ic_within_down": 0.07896023410126841,
+      "mean_fwd_when_pos": 0.041763988513506545,
+      "mean_fwd_when_neg": 0.10138880972826285,
+      "n_pos": 1315,
+      "n_neg": 625
+    },
+    {
+      "feature": "Institutional Transactions",
+      "ic": 0.043148888641768426,
+      "ic_within_up": 0.09221925092515683,
+      "ic_within_down": -0.02580047530884152,
+      "mean_fwd_when_pos": 0.13045183705316835,
+      "mean_fwd_when_neg": 0.09678956090010225,
+      "n_pos": 2575,
+      "n_neg": 2419
+    },
+    {
+      "feature": "d_Average Volume",
+      "ic": 0.02946356888320947,
+      "ic_within_up": 0.062323525549781225,
+      "ic_within_down": -0.008071858301480671,
+      "mean_fwd_when_pos": 0.12085635769619209,
+      "mean_fwd_when_neg": 0.07974886312850478,
+      "n_pos": 7211,
+      "n_neg": 3901
+    },
+    {
+      "feature": "d_Short Float",
+      "ic": 0.029383817954156014,
+      "ic_within_up": 0.0364093339738779,
+      "ic_within_down": -0.010560487702959772,
+      "mean_fwd_when_pos": 0.10196862667681376,
+      "mean_fwd_when_neg": 0.1186209458155915,
+      "n_pos": 2601,
+      "n_neg": 2815
+    },
+    {
+      "feature": "d_Relative Volume",
+      "ic": -0.028461267410178875,
+      "ic_within_up": -0.026664395138427804,
+      "ic_within_down": 0.010081812735542532,
+      "mean_fwd_when_pos": 0.08660390649930277,
+      "mean_fwd_when_neg": 0.11606931650626752,
+      "n_pos": 4486,
+      "n_neg": 6939
+    },
+    {
+      "feature": "d_Sales Year Over Year TTM",
+      "ic": 0.01958230111023213,
+      "ic_within_up": 0.007938314590656154,
+      "ic_within_down": 0.017986339731994438,
+      "mean_fwd_when_pos": 0.04095754174696435,
+      "mean_fwd_when_neg": 0.01362480899754244,
+      "n_pos": 34,
+      "n_neg": 21
+    },
+    {
+      "feature": "d_Short Ratio",
+      "ic": 0.019081922116060978,
+      "ic_within_up": 0.015075576429964092,
+      "ic_within_down": 0.022662966767579812,
+      "mean_fwd_when_pos": 0.10498330966751239,
+      "mean_fwd_when_neg": 0.10051403955111082,
+      "n_pos": 5524,
+      "n_neg": 5566
+    },
+    {
+      "feature": "d_Sales Growth Quarter Over Quarter",
+      "ic": 0.01867150989920737,
+      "ic_within_up": -0.001987212509219051,
+      "ic_within_down": 0.03588628217722129,
+      "mean_fwd_when_pos": 0.0450716623163776,
+      "mean_fwd_when_neg": 0.022871447831187084,
+      "n_pos": 29,
+      "n_neg": 27
+    },
+    {
+      "feature": "d_Insider Transactions",
+      "ic": 0.014425987322137838,
+      "ic_within_up": 0.02069861632859549,
+      "ic_within_down": -0.03602609914093757,
+      "mean_fwd_when_pos": 0.09984988700866605,
+      "mean_fwd_when_neg": 0.06057742963870946,
+      "n_pos": 91,
+      "n_neg": 105
+    },
+    {
+      "feature": "d_EPS Surprise",
+      "ic": 0.012708136792915927,
+      "ic_within_up": -0.006980244111785065,
+      "ic_within_down": 0.0005097740175300008,
+      "mean_fwd_when_pos": 0.014065622324564792,
+      "mean_fwd_when_neg": 0.014527790316731102,
+      "n_pos": 20,
+      "n_neg": 18
+    },
+    {
+      "feature": "d_Total Debt/Equity",
+      "ic": -0.009798787494251386,
+      "ic_within_up": -0.003201198382499111,
+      "ic_within_down": 0.015566683137687975,
+      "mean_fwd_when_pos": 0.0250759393106073,
+      "mean_fwd_when_neg": 0.06555988574461843,
+      "n_pos": 19,
+      "n_neg": 33
+    },
+    {
+      "feature": "d_Analyst Recom",
+      "ic": -0.006747834436971634,
+      "ic_within_up": -0.016589150133519238,
+      "ic_within_down": -0.028123311001704544,
+      "mean_fwd_when_pos": 0.05368322022867389,
+      "mean_fwd_when_neg": 0.05999421803893694,
+      "n_pos": 84,
+      "n_neg": 114
+    },
+    {
+      "feature": "d_Gross Margin",
+      "ic": -0.0005168208046389089,
+      "ic_within_up": -0.006657417420626349,
+      "ic_within_down": -0.010941471432340876,
+      "mean_fwd_when_pos": 0.029599024169593344,
+      "mean_fwd_when_neg": 0.03344035323536313,
+      "n_pos": 32,
+      "n_neg": 29
+    },
+    {
+      "feature": "d_Profit Margin",
+      "ic": 0.00020612484457015797,
+      "ic_within_up": -0.0005497483634261377,
+      "ic_within_down": 0.019140784372120103,
+      "mean_fwd_when_pos": 0.026257272646509712,
+      "mean_fwd_when_neg": 0.033451145427639224,
+      "n_pos": 32,
+      "n_neg": 26
+    }
+  ],
+  "score_ic": -0.3145804916686096,
+  "score_calibration": [
+    {
+      "quintile": 1,
+      "mean_fwd": 0.2289141552915601,
+      "hit_up": 0.8532297628781684,
+      "n": 2446
+    },
+    {
+      "quintile": 2,
+      "mean_fwd": 0.0820148377754731,
+      "hit_up": 0.680365296803653,
+      "n": 3285
+    },
+    {
+      "quintile": 3,
+      "mean_fwd": 0.06780467333656531,
+      "hit_up": 0.4059040590405904,
+      "n": 1626
+    },
+    {
+      "quintile": 4,
+      "mean_fwd": 0.056811956883961595,
+      "hit_up": 0.3903002309468822,
+      "n": 2165
+    },
+    {
+      "quintile": 5,
+      "mean_fwd": 0.06443684686645726,
+      "hit_up": 0.5288288288288289,
+      "n": 2220
+    }
+  ],
+  "interactions": [
+    {
+      "name": "true_ret>3% & DOWNTREND",
+      "n": 591,
+      "mean_fwd": 0.18966147456080185,
+      "hit_up": 0.6074450084602369
+    },
+    {
+      "name": "true_ret>3% & UPTREND",
+      "n": 312,
+      "mean_fwd": -0.003704519638884827,
+      "hit_up": 0.5032051282051282
+    },
+    {
+      "name": "true_ret>3% & MIXED",
+      "n": 231,
+      "mean_fwd": 0.009466456383300627,
+      "hit_up": 0.5324675324675324
+    }
+  ],
+  "risk": [
+    {
+      "name": "EXTENDED",
+      "n": 151,
+      "mean_fwd": -0.00786698878527208,
+      "mean_fwd_if_score_top": -0.03496925493561675
+    },
+    {
+      "name": "WASHED",
+      "n": 2061,
+      "mean_fwd": 0.38356462269048613,
+      "mean_fwd_if_score_top": 0.27509616975184675
+    }
+  ]
+}
