@@ -1648,6 +1648,13 @@
       "asof": "2026-11-27",
       "first_recorded": "2026-11-27"
      }
+    },
+    "fwd_3d": {
+     "files": {
+      "sha": "088cae5b2e782f1bb96cc5abe2a68eefed2fcf57a5aa7ab6b5e72e7ef4133d41",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
+     }
     }
    }
   },
@@ -1659,6 +1666,25 @@
       "sha": "338f2f100fd92c9a10f22afacdf439971888f23afd0a00c4d8dbe41a11aa2fe7",
       "asof": "2026-11-27",
       "first_recorded": "2026-11-27"
+     }
+    },
+    "fwd_3d": {
+     "files": {
+      "sha": "9afc65110b435604cd60330d4615d17cf6655d92941e4e78d799bc2d9ff5433a",
+      "asof": "2026-12-03",
+      "first_recorded": "2026-12-03"
+     }
+    }
+   }
+  },
+  "data/attribution/2026-11-27_summary.json": {
+   "kind": "attr_pointer",
+   "groups": {
+    "fwd_2d": {
+     "files": {
+      "sha": "3c0e16f7f640d3922f286dfa77fc0b74d7b07c8a08b22ce7c1574e5fff536d8a",
+      "asof": "2026-12-03",
+      "first_recorded": "2026-12-03"
      }
     }
    }
@@ -4981,6 +5007,11 @@
       "sha": "8d94f2724c9aaf25ff10fe946328c5c2e92645bbb36d687092760e45c6f40d13",
       "asof": "2026-11-27",
       "first_recorded": "2026-11-27"
+     },
+     "3d": {
+      "sha": "750678257f3ecdb5496feb5c9ebec897a9a0aa4f1b80f6d6c4803843546f5bc3",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
      }
     }
    }
@@ -4993,6 +5024,11 @@
       "sha": "f36b34a8540a6e5391333f4ad72588900cdb5cc35579be003b95b1de8805df34",
       "asof": "2026-11-25",
       "first_recorded": "2026-11-25"
+     },
+     "final": {
+      "sha": "f3319b4065b69ef79b135b30276cb78a0a964d13657a7d318ef1634e18bd8617",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
      }
     }
    }
@@ -5010,6 +5046,16 @@
       "sha": "33b7b4f93526d17f1377465ab416fd3a03a2fc3dcd4991600d6d50ff388ee498",
       "asof": "2026-11-27",
       "first_recorded": "2026-11-27"
+     },
+     "2d": {
+      "sha": "9853048cb5608ed84531c8feb83d5e608b043ae188cd1fef9b9f96ffc848ea60",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
+     },
+     "3d": {
+      "sha": "951eb003161714df29c58714076db35908654ee0bf40288e42eab0e7a71e93cc",
+      "asof": "2026-12-03",
+      "first_recorded": "2026-12-03"
      }
     }
    }
@@ -5022,6 +5068,45 @@
       "sha": "2356a495878a5d4971466deb0c9e0ab78e818622fa53433bb2a8e2a9b4c1b3b4",
       "asof": "2026-11-27",
       "first_recorded": "2026-11-27"
+     },
+     "final": {
+      "sha": "f92d34edcb561c45c1cbea615c81413e22425633eb29f372f34fd00c9c5ac17c",
+      "asof": "2026-12-03",
+      "first_recorded": "2026-12-03"
+     }
+    }
+   }
+  },
+  "data/labels/2026-11-27_fwd.csv": {
+   "kind": "labels",
+   "groups": {
+    "all": {
+     "base": {
+      "sha": "a046189c288c29b6c9f3d2b403f554d1eef43d78ebad4abcb98ebd51a790355d",
+      "asof": "2026-11-27",
+      "first_recorded": "2026-12-03"
+     },
+     "1d": {
+      "sha": "938576ffdf63c66d717ea25af9d754bfa4942af0ea1ced9a70e9f64bf8b6a368",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
+     },
+     "2d": {
+      "sha": "6596d30b93c7e8258228f709bdef293effdfc7cce59ed5779f1b46decf3a6aa1",
+      "asof": "2026-12-03",
+      "first_recorded": "2026-12-03"
+     }
+    }
+   }
+  },
+  "data/labels/2026-11-27_fwd.meta.json": {
+   "kind": "label_meta",
+   "groups": {
+    "all": {
+     "first": {
+      "sha": "7e46feb6248044ef38ca5dd70f5f7047b071571425de59960f9b73ec481fda32",
+      "asof": "2026-12-02",
+      "first_recorded": "2026-12-03"
      }
     }
    }
