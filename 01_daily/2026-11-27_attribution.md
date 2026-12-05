@@ -1,73 +1,73 @@
-# Factor attribution — signal 2026-11-27 → prediction day 2026-12-03
+# Factor attribution — signal 2026-11-27 → prediction day 2026-12-04
 
 ## Trade window (read this first)
 
 | Role | Date | Meaning |
 |------|------|---------|
 | **Signal as-of** | **2026-11-27** | Features/scores formed from this snapshot (and deltas vs **2026-11-25**). Only data on/before this date. |
-| **Prediction day** | **2026-12-03** | The trading day the forward return is for (exit snapshot). |
+| **Prediction day** | **2026-12-04** | The trading day the forward return is for (exit snapshot). |
 | **Entry price** | Price @ 2026-11-27 | Long: buy here; short: sell here. |
-| **Exit price** | Price @ 2026-12-03 | Close proxy on prediction day. |
-| **Return column** | `fwd_2d` | Long: exit/entry − 1; short = opposite. |
+| **Exit price** | Price @ 2026-12-04 | Close proxy on prediction day. |
+| **Return column** | `fwd_3d` | Long: exit/entry − 1; short = opposite. |
 
-Graded **n=11744** names with valid entry and exit prices.
+Graded **n=11743** names with valid entry and exit prices.
 
 Provisional until multiple signal dates agree.
 
 _Column guide: **IC** = Spearman(feature, long forward return); **IC↑** / **IC↓** = IC among names that went up / down._
 
 ## Score calibration (long fwd)
-- Spearman IC(total_score, fwd_2d) = **0.1098**
+- Spearman IC(total_score, fwd_3d) = **0.0980**
 
 | Quintile | Mean long fwd | Hit up>1.5% | n |
 |---|---|---|---|
-| 1 | 11.74% | 34.3% | 2360 |
-| 2 | 16.03% | 31.9% | 2612 |
-| 3 | 3.95% | 36.7% | 2459 |
-| 4 | 9.23% | 44.5% | 2151 |
-| 5 | 5.62% | 52.9% | 2162 |
+| 1 | 11.80% | 26.9% | 2359 |
+| 2 | 15.02% | 24.8% | 2612 |
+| 3 | 2.38% | 29.8% | 2459 |
+| 4 | 8.47% | 37.4% | 2151 |
+| 5 | 5.80% | 46.1% | 2162 |
 
 ## Top |IC| features
 
 | Feature | IC | IC↑ | IC↓ | Mean fwd when + | Mean fwd when − | n+/n− |
 |---|---|---|---|---|---|---|
-| d_20-Day Simple Moving Average | +0.3803 | +0.5122 | -0.2343 | 8.74% | 11.72% | 9392/2274 |
-| d_Performance (Quarter) | +0.3768 | +0.4468 | -0.1272 | 8.76% | 14.37% | 9244/2025 |
-| d_50-Day Simple Moving Average | +0.3682 | +0.4659 | -0.1808 | 8.69% | 11.82% | 9282/2370 |
-| true_ret | +0.3572 | +0.4546 | -0.1522 | 7.34% | 6.05% | 9030/2273 |
-| Performance (Month) | -0.3466 | -0.5291 | +0.2219 | 0.56% | 13.49% | 3496/8063 |
-| d_Performance (YTD) | +0.3411 | +0.2945 | -0.0909 | 7.88% | 2.15% | 9087/2332 |
-| d_200-Day Simple Moving Average | +0.3365 | +0.3611 | -0.1339 | 8.67% | 2.47% | 9232/2396 |
-| d_Performance (Week) | +0.3189 | +0.4569 | -0.2456 | 10.41% | 5.28% | 9699/1876 |
-| upside_pct_lvl | +0.3014 | +0.5055 | -0.2807 | 7.72% | -0.87% | 4354/266 |
-| d_Forward P/E | +0.3008 | +0.3310 | -0.0256 | 1.13% | 0.02% | 2441/426 |
-| d_Price | +0.2920 | +0.1003 | -0.0458 | 7.34% | 6.05% | 9030/2273 |
-| Relative Strength Index (14) | -0.2497 | -0.3480 | +0.2988 | 9.50% | n/a | 11652/0 |
-| d_Relative Strength Index (14) | +0.2398 | -0.0564 | -0.0405 | 9.58% | 9.08% | 9053/2349 |
-| d_Performance (Month) | +0.1359 | +0.1702 | -0.0835 | 6.56% | 17.78% | 8312/3158 |
-| Performance (Week) | -0.1003 | -0.1319 | -0.0693 | 3.69% | 25.96% | 8562/3050 |
-| d_Beta | +0.0930 | +0.0615 | +0.0610 | 33.01% | 4.13% | 1600/4434 |
-| d_Volatility (Month) | +0.0911 | +0.1384 | -0.0550 | 14.59% | 7.20% | 5019/4702 |
-| Short Float | +0.0708 | +0.2489 | -0.2029 | 10.86% | n/a | 5579/0 |
-| d_Market Cap | +0.0676 | -0.0098 | +0.0626 | 8.03% | 5.88% | 4439/1299 |
-| Institutional Transactions | +0.0570 | +0.0892 | -0.0007 | 17.22% | 6.56% | 2574/2421 |
-| d_Analyst Recom | +0.0366 | +0.0074 | +0.0177 | 2.91% | 0.45% | 168/115 |
-| d_Gross Margin | +0.0365 | +0.0295 | +0.0350 | 30.30% | -0.64% | 11/16 |
-| d_Insider Transactions | +0.0332 | +0.0616 | -0.0069 | 18.70% | 1.16% | 219/160 |
-| d_Relative Volume | -0.0322 | -0.0020 | -0.0052 | 8.65% | 9.67% | 1548/9839 |
-| d_Short Ratio | -0.0298 | -0.0643 | +0.0564 | 3.53% | 7.44% | 2275/4789 |
+| d_Performance (Quarter) | +0.2658 | +0.3730 | -0.1808 | 8.43% | 12.26% | 9243/2025 |
+| d_Performance (YTD) | +0.2595 | +0.2278 | -0.0958 | 7.97% | 1.53% | 9087/2332 |
+| true_ret | +0.2466 | +0.3675 | -0.1824 | 7.11% | 4.56% | 9030/2273 |
+| d_50-Day Simple Moving Average | +0.2460 | +0.3756 | -0.2175 | 8.42% | 9.74% | 9281/2370 |
+| d_20-Day Simple Moving Average | +0.2421 | +0.4115 | -0.2784 | 8.39% | 9.87% | 9391/2274 |
+| d_200-Day Simple Moving Average | +0.2381 | +0.2871 | -0.1541 | 8.46% | 1.96% | 9231/2396 |
+| d_Price | +0.2308 | +0.0304 | -0.0270 | 7.11% | 4.56% | 9030/2273 |
+| d_Forward P/E | +0.2274 | +0.2678 | -0.0174 | 0.60% | 0.15% | 2441/426 |
+| d_Performance (Week) | +0.2232 | +0.3836 | -0.2704 | 9.40% | 6.39% | 9698/1876 |
+| Performance (Month) | -0.1801 | -0.4069 | +0.2823 | 0.96% | 12.37% | 3496/8062 |
+| d_Relative Strength Index (14) | +0.1628 | -0.1084 | -0.0248 | 9.18% | 7.50% | 9053/2349 |
+| upside_pct_lvl | +0.1618 | +0.4794 | -0.3222 | 7.14% | -0.46% | 4354/266 |
+| Relative Strength Index (14) | -0.1004 | -0.2602 | +0.3064 | 8.85% | n/a | 11651/0 |
+| d_Performance (Month) | +0.0884 | +0.1280 | -0.1059 | 6.15% | 16.47% | 8312/3157 |
+| d_Market Cap | +0.0661 | -0.0437 | +0.0899 | 7.52% | 4.70% | 4439/1299 |
+| Institutional Transactions | +0.0622 | +0.1106 | -0.0171 | 15.56% | 5.84% | 2573/2421 |
+| d_Beta | +0.0471 | +0.0038 | +0.0694 | 27.80% | 3.64% | 1599/4434 |
+| Short Float | +0.0443 | +0.2153 | -0.1941 | 9.69% | n/a | 5578/0 |
+| d_Gross Margin | +0.0400 | +0.0234 | +0.0023 | 20.15% | -1.24% | 11/16 |
+| d_Analyst Recom | +0.0309 | +0.0024 | +0.0010 | 1.58% | -0.36% | 168/115 |
+| d_Volatility (Month) | +0.0286 | +0.0579 | -0.0637 | 14.64% | 5.27% | 5019/4701 |
+| d_Relative Volume | -0.0236 | +0.0307 | -0.0381 | 8.82% | 8.91% | 1547/9839 |
+| d_Short Ratio | -0.0230 | -0.0405 | +0.0273 | 4.03% | 6.05% | 2274/4789 |
+| d_Sales Year Over Year TTM | -0.0154 | -0.0165 | -0.0025 | -0.90% | 5.27% | 9/5 |
+| d_Short Float | -0.0140 | -0.0495 | +0.0092 | -1.78% | -1.53% | 21/26 |
 
 ## Combinations
 
 | Pattern | n | Mean long fwd | Hit up |
 |---|---|---|---|
-| true_ret>3% & DOWNTREND | 1989 | 28.67% | 72.5% |
-| true_ret>3% & UPTREND | 260 | 4.63% | 55.0% |
-| true_ret>3% & MIXED | 245 | 2.83% | 54.7% |
+| true_ret>3% & DOWNTREND | 1989 | 29.17% | 61.0% |
+| true_ret>3% & UPTREND | 260 | 5.23% | 53.8% |
+| true_ret>3% & MIXED | 245 | 1.19% | 49.8% |
 
 ## Risk dominance probes
 
 | State | n | Mean long fwd | Mean fwd if score top quintile |
 |---|---|---|---|
-| EXTENDED | 165 | 17.38% | 0.45% |
-| WASHED | 1766 | 51.10% | 15.91% |
+| EXTENDED | 165 | 14.91% | -3.44% |
+| WASHED | 1765 | 49.36% | 25.58% |

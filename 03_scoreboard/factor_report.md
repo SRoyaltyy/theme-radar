@@ -1,6 +1,6 @@
 # Factor report — multi-date aggregate
 
-_Generated 2026-12-03 16:25 EST from 78 scan dates._
+_Generated 2026-12-04 21:50 EST from 79 scan dates._
 
 How to read: **IC** = Spearman rank correlation between the factor and the forward return, computed per scan date then averaged (mean IC). **ICIR** = mean/std across dates — the consistency score; |ICIR| above ~0.5 with sign consistency ≥ 2/3 is what we call a real signal. **spread** = average forward return when the factor is positive minus when negative. Factors marked ⚠️ flips sign between dates — treat as noise.
 
@@ -85,7 +85,8 @@ How to read: **IC** = Spearman rank correlation between the factor and the forwa
 | 2026-11-20 | 2026-11-19 | 2026-11-23 | 2026-11-24 | 2026-11-25 | 11735 |
 | 2026-11-24 | 2026-11-23 | 2026-11-25 | 2026-11-27 | 2026-12-02 | 11768 |
 | 2026-11-25 | 2026-11-24 | 2026-11-27 | 2026-12-02 | 2026-12-03 | 11771 |
-| 2026-11-27 | 2026-11-25 | 2026-12-02 | 2026-12-03 | — | 11746 |
+| 2026-11-27 | 2026-11-25 | 2026-12-02 | 2026-12-03 | 2026-12-04 | 11746 |
+| 2026-12-03 | 2026-12-02 | 2026-12-04 | — | — | 11776 |
 
 ## Composite score effectiveness (total_score IC)
 
@@ -168,55 +169,56 @@ How to read: **IC** = Spearman rank correlation between the factor and the forwa
 | 2026-11-20 | -0.4649 | -0.3709 | -0.3294 |
 | 2026-11-24 | +0.1239 | -0.1890 | -0.3146 |
 | 2026-11-25 | -0.1635 | -0.2520 | -0.2452 |
-| 2026-11-27 | +0.0834 | +0.1098 | — |
-- **1d**: mean IC **-0.0179**, ICIR -0.14, sign consistency 59% over 78 dates
+| 2026-11-27 | +0.0834 | +0.1098 | +0.0980 |
+| 2026-12-03 | -0.0332 | — | — |
+- **1d**: mean IC **-0.0181**, ICIR -0.14, sign consistency 59% over 79 dates
 - **2d**: mean IC **-0.0137**, ICIR -0.10, sign consistency 51% over 78 dates
-- **3d**: mean IC **-0.0137**, ICIR -0.09, sign consistency 53% over 77 dates
+- **3d**: mean IC **-0.0123**, ICIR -0.08, sign consistency 53% over 78 dates
 
 ## Factor ranking — 1d forward returns
 
 | Factor | Mean IC | ICIR | Sign cons. | Dates | Spread | Verdict |
 |---|---|---|---|---|---|---|
-| short_fwd_1d | -1.0000 | -8479997719459465.00 | 100% | 78 | -6.44% | ✅ consistent |
+| short_fwd_1d | -1.0000 | -9183252372743496.00 | 100% | 79 | -6.47% | ✅ consistent |
 | short_fwd_2d | -0.6263 | -5.08 | 100% | 78 | -5.08% | ✅ consistent |
-| short_fwd_3d | -0.5067 | -3.40 | 99% | 77 | -4.41% | ✅ consistent |
-| exit_price_3d | +0.0761 | +0.83 | 78% | 77 | n/a | ✅ consistent |
-| exit_price_1d | +0.0742 | +0.81 | 77% | 78 | n/a | ✅ consistent |
+| short_fwd_3d | -0.5095 | -3.40 | 99% | 78 | -4.56% | ✅ consistent |
+| exit_price_1d | +0.0758 | +0.82 | 77% | 79 | n/a | ✅ consistent |
 | exit_price_2d | +0.0741 | +0.81 | 77% | 78 | n/a | ✅ consistent |
-| Volatility (Month) | -0.0710 | -0.40 | 64% | 77 | +0.49% | ⚠️ flips / too few dates |
-| Market Cap | +0.0689 | +0.78 | 77% | 78 | n/a | ✅ consistent |
-| Profit Margin | +0.0660 | +0.51 | 69% | 78 | -2.19% | ✅ consistent |
-| upside_pct_lvl | -0.0637 | -0.34 | 67% | 78 | +0.87% | ✅ consistent |
-| upside_pct | -0.0637 | -0.34 | 67% | 78 | +0.87% | ✅ consistent |
-| Institutional Ownership | +0.0623 | +0.71 | 78% | 78 | n/a | ✅ consistent |
-| Price | +0.0570 | +0.62 | 69% | 78 | n/a | ✅ consistent |
-| entry_price | +0.0570 | +0.62 | 69% | 78 | n/a | ✅ consistent |
-| Target Price | +0.0454 | +0.51 | 68% | 78 | n/a | ✅ consistent |
-| Performance (YTD) | +0.0420 | +0.42 | 67% | 78 | -1.36% | ✅ consistent |
-| 200-Day Simple Moving Average | +0.0389 | +0.26 | 65% | 78 | -1.23% | ⚠️ flips / too few dates |
-| w_pos | -0.0358 | -0.31 | 67% | 78 | n/a | ✅ consistent |
-| Beta | -0.0350 | -0.14 | 51% | 77 | -2.17% | ⚠️ flips / too few dates |
-| Analyst Recom | +0.0345 | +0.27 | 63% | 78 | n/a | ⚠️ flips / too few dates |
-| d_Performance (Week) | -0.0333 | -0.18 | 54% | 76 | -0.20% | ⚠️ flips / too few dates |
-| valuation_score | -0.0333 | -0.32 | 65% | 78 | +0.92% | ⚠️ flips / too few dates |
-| n_pos | -0.0329 | -0.28 | 62% | 78 | n/a | ⚠️ flips / too few dates |
-| Gross Margin | +0.0319 | +0.45 | 65% | 78 | -2.29% | ⚠️ flips / too few dates |
-| Average Volume | -0.0289 | -0.41 | 68% | 78 | n/a | ✅ consistent |
-| EPS Surprise | +0.0269 | +0.58 | 73% | 78 | -0.31% | ✅ consistent |
-| Insider Transactions | -0.0236 | -0.49 | 67% | 78 | +1.27% | ✅ consistent |
-| d_200-Day Simple Moving Average | -0.0231 | -0.13 | 53% | 76 | -0.35% | ⚠️ flips / too few dates |
-| d_50-Day Simple Moving Average | -0.0211 | -0.12 | 54% | 76 | -0.40% | ⚠️ flips / too few dates |
-| 50-Day Simple Moving Average | +0.0207 | +0.10 | 63% | 78 | -1.05% | ⚠️ flips / too few dates |
+| exit_price_3d | +0.0741 | +0.80 | 77% | 78 | n/a | ✅ consistent |
+| Volatility (Month) | -0.0732 | -0.41 | 64% | 78 | +0.49% | ⚠️ flips / too few dates |
+| Market Cap | +0.0704 | +0.79 | 77% | 79 | n/a | ✅ consistent |
+| Profit Margin | +0.0679 | +0.52 | 70% | 79 | -2.17% | ✅ consistent |
+| upside_pct_lvl | -0.0674 | -0.36 | 67% | 79 | +0.86% | ✅ consistent |
+| upside_pct | -0.0674 | -0.36 | 67% | 79 | +0.86% | ✅ consistent |
+| Institutional Ownership | +0.0637 | +0.73 | 78% | 79 | n/a | ✅ consistent |
+| Price | +0.0585 | +0.63 | 70% | 79 | n/a | ✅ consistent |
+| entry_price | +0.0585 | +0.63 | 70% | 79 | n/a | ✅ consistent |
+| Target Price | +0.0466 | +0.52 | 68% | 79 | n/a | ✅ consistent |
+| Performance (YTD) | +0.0441 | +0.43 | 67% | 79 | -1.36% | ✅ consistent |
+| 200-Day Simple Moving Average | +0.0429 | +0.28 | 66% | 79 | -1.22% | ⚠️ flips / too few dates |
+| Beta | -0.0390 | -0.16 | 51% | 78 | -2.14% | ⚠️ flips / too few dates |
+| w_pos | -0.0365 | -0.32 | 67% | 79 | n/a | ✅ consistent |
+| Analyst Recom | +0.0362 | +0.28 | 63% | 79 | n/a | ⚠️ flips / too few dates |
+| d_Performance (Week) | -0.0348 | -0.19 | 55% | 77 | -0.21% | ⚠️ flips / too few dates |
+| valuation_score | -0.0336 | -0.33 | 66% | 79 | +0.90% | ⚠️ flips / too few dates |
+| n_pos | -0.0335 | -0.29 | 62% | 79 | n/a | ⚠️ flips / too few dates |
+| Gross Margin | +0.0330 | +0.47 | 66% | 79 | -2.35% | ⚠️ flips / too few dates |
+| Average Volume | -0.0283 | -0.40 | 67% | 79 | n/a | ✅ consistent |
+| EPS Surprise | +0.0269 | +0.58 | 73% | 79 | -0.32% | ✅ consistent |
+| 50-Day Simple Moving Average | +0.0249 | +0.12 | 63% | 79 | -1.04% | ⚠️ flips / too few dates |
+| Insider Transactions | -0.0242 | -0.50 | 67% | 79 | +1.27% | ✅ consistent |
+| d_200-Day Simple Moving Average | -0.0242 | -0.14 | 53% | 77 | -0.34% | ⚠️ flips / too few dates |
+| d_50-Day Simple Moving Average | -0.0228 | -0.13 | 55% | 77 | -0.38% | ⚠️ flips / too few dates |
 
 ## Factor ranking — 2d forward returns
 
 | Factor | Mean IC | ICIR | Sign cons. | Dates | Spread | Verdict |
 |---|---|---|---|---|---|---|
-| short_fwd_2d | -1.0000 | -9124945418971096.00 | 100% | 78 | -9.86% | ✅ consistent |
-| short_fwd_3d | -0.7499 | -8.74 | 100% | 77 | -8.49% | ✅ consistent |
+| short_fwd_2d | -1.0000 | -7954942989323884.00 | 100% | 78 | -9.86% | ✅ consistent |
+| short_fwd_3d | -0.7512 | -8.73 | 100% | 78 | -8.67% | ✅ consistent |
 | short_fwd_1d | -0.6263 | -5.08 | 100% | 78 | -5.87% | ✅ consistent |
-| exit_price_3d | +0.1062 | +1.19 | 86% | 77 | n/a | ✅ consistent |
 | exit_price_2d | +0.1045 | +1.16 | 86% | 78 | n/a | ✅ consistent |
+| exit_price_3d | +0.1045 | +1.16 | 85% | 78 | n/a | ✅ consistent |
 | Volatility (Month) | -0.0965 | -0.54 | 73% | 77 | +0.59% | ✅ consistent |
 | Market Cap | +0.0934 | +0.97 | 82% | 78 | n/a | ✅ consistent |
 | exit_price_1d | +0.0922 | +1.02 | 82% | 78 | n/a | ✅ consistent |
@@ -247,36 +249,36 @@ How to read: **IC** = Spearman rank correlation between the factor and the forwa
 
 | Factor | Mean IC | ICIR | Sign cons. | Dates | Spread | Verdict |
 |---|---|---|---|---|---|---|
-| short_fwd_3d | -1.0000 | -11408131381757118.00 | 100% | 77 | -12.42% | ✅ consistent |
-| short_fwd_2d | -0.7499 | -8.74 | 100% | 77 | -8.80% | ✅ consistent |
-| short_fwd_1d | -0.5067 | -3.40 | 99% | 77 | -5.12% | ✅ consistent |
-| Volatility (Month) | -0.1233 | -0.71 | 76% | 76 | +1.20% | ✅ consistent |
-| exit_price_3d | +0.1220 | +1.33 | 90% | 77 | n/a | ✅ consistent |
-| upside_pct | -0.1127 | -0.61 | 74% | 77 | +2.02% | ✅ consistent |
-| upside_pct_lvl | -0.1127 | -0.61 | 74% | 77 | +2.01% | ✅ consistent |
-| exit_price_2d | +0.1118 | +1.22 | 90% | 77 | n/a | ✅ consistent |
-| Market Cap | +0.1078 | +1.09 | 84% | 77 | n/a | ✅ consistent |
-| Profit Margin | +0.1065 | +0.86 | 82% | 77 | -5.18% | ✅ consistent |
-| exit_price_1d | +0.1018 | +1.09 | 86% | 77 | n/a | ✅ consistent |
-| Institutional Ownership | +0.0977 | +0.99 | 81% | 77 | n/a | ✅ consistent |
-| Price | +0.0914 | +0.98 | 81% | 77 | n/a | ✅ consistent |
-| entry_price | +0.0914 | +0.98 | 81% | 77 | n/a | ✅ consistent |
-| Beta | -0.0754 | -0.33 | 66% | 76 | -5.51% | ⚠️ flips / too few dates |
-| Target Price | +0.0735 | +0.79 | 77% | 77 | n/a | ✅ consistent |
-| 200-Day Simple Moving Average | +0.0706 | +0.49 | 73% | 77 | -2.91% | ✅ consistent |
-| Performance (YTD) | +0.0650 | +0.65 | 75% | 77 | -3.24% | ✅ consistent |
-| Analyst Recom | +0.0635 | +0.49 | 69% | 77 | n/a | ✅ consistent |
-| 50-Day Simple Moving Average | +0.0573 | +0.30 | 62% | 77 | -2.44% | ⚠️ flips / too few dates |
-| Gross Margin | +0.0541 | +0.77 | 77% | 77 | -5.07% | ✅ consistent |
-| valuation_score | -0.0530 | -0.55 | 73% | 77 | +2.11% | ✅ consistent |
-| w_pos | -0.0511 | -0.40 | 69% | 77 | n/a | ✅ consistent |
-| 20-Day Simple Moving Average | +0.0505 | +0.23 | 62% | 77 | -2.28% | ⚠️ flips / too few dates |
-| Performance (Month) | +0.0485 | +0.25 | 57% | 77 | -2.35% | ⚠️ flips / too few dates |
-| Relative Strength Index (14) | +0.0450 | +0.25 | 64% | 77 | n/a | ⚠️ flips / too few dates |
-| n_pos | -0.0437 | -0.34 | 62% | 77 | n/a | ⚠️ flips / too few dates |
-| EPS Surprise | +0.0418 | +0.83 | 75% | 77 | -0.53% | ✅ consistent |
-| Average Volume | -0.0402 | -0.62 | 68% | 77 | n/a | ✅ consistent |
-| Insider Transactions | -0.0349 | -0.66 | 83% | 77 | +2.95% | ✅ consistent |
+| short_fwd_3d | -1.0000 | -9124945418971096.00 | 100% | 78 | -12.57% | ✅ consistent |
+| short_fwd_2d | -0.7512 | -8.73 | 100% | 78 | -8.96% | ✅ consistent |
+| short_fwd_1d | -0.5095 | -3.40 | 99% | 78 | -5.26% | ✅ consistent |
+| exit_price_3d | +0.1211 | +1.33 | 90% | 78 | n/a | ✅ consistent |
+| Volatility (Month) | -0.1197 | -0.68 | 75% | 77 | +1.20% | ✅ consistent |
+| exit_price_2d | +0.1110 | +1.21 | 90% | 78 | n/a | ✅ consistent |
+| upside_pct | -0.1092 | -0.59 | 73% | 78 | +2.09% | ✅ consistent |
+| upside_pct_lvl | -0.1092 | -0.59 | 73% | 78 | +2.08% | ✅ consistent |
+| Market Cap | +0.1064 | +1.08 | 85% | 78 | n/a | ✅ consistent |
+| Profit Margin | +0.1038 | +0.83 | 81% | 78 | -5.33% | ✅ consistent |
+| exit_price_1d | +0.1010 | +1.09 | 86% | 78 | n/a | ✅ consistent |
+| Institutional Ownership | +0.0964 | +0.97 | 79% | 78 | n/a | ✅ consistent |
+| Price | +0.0903 | +0.97 | 81% | 78 | n/a | ✅ consistent |
+| entry_price | +0.0903 | +0.97 | 81% | 78 | n/a | ✅ consistent |
+| Beta | -0.0728 | -0.32 | 65% | 77 | -6.03% | ⚠️ flips / too few dates |
+| Target Price | +0.0728 | +0.79 | 77% | 78 | n/a | ✅ consistent |
+| 200-Day Simple Moving Average | +0.0687 | +0.48 | 72% | 78 | -3.02% | ✅ consistent |
+| Performance (YTD) | +0.0652 | +0.65 | 76% | 78 | -3.38% | ✅ consistent |
+| Analyst Recom | +0.0605 | +0.46 | 68% | 78 | n/a | ✅ consistent |
+| 50-Day Simple Moving Average | +0.0547 | +0.29 | 62% | 78 | -2.57% | ⚠️ flips / too few dates |
+| Gross Margin | +0.0528 | +0.75 | 76% | 78 | -5.16% | ✅ consistent |
+| valuation_score | -0.0516 | -0.54 | 72% | 78 | +2.19% | ✅ consistent |
+| w_pos | -0.0488 | -0.38 | 68% | 78 | n/a | ✅ consistent |
+| 20-Day Simple Moving Average | +0.0484 | +0.23 | 62% | 78 | -2.39% | ⚠️ flips / too few dates |
+| Performance (Month) | +0.0456 | +0.23 | 56% | 78 | -2.47% | ⚠️ flips / too few dates |
+| Relative Strength Index (14) | +0.0431 | +0.24 | 63% | 78 | n/a | ⚠️ flips / too few dates |
+| EPS Surprise | +0.0419 | +0.84 | 76% | 78 | -0.57% | ✅ consistent |
+| n_pos | -0.0411 | -0.31 | 62% | 78 | n/a | ⚠️ flips / too few dates |
+| Average Volume | -0.0397 | -0.61 | 68% | 78 | n/a | ✅ consistent |
+| Insider Transactions | -0.0349 | -0.67 | 83% | 78 | +3.01% | ✅ consistent |
 
 ## What to do with this
 
